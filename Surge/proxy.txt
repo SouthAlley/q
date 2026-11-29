@@ -67,3 +67,6 @@ DOMAIN,iptv.445569.xyz // Added for: iptv.445569.xyz:443
 DOMAIN,live.fanmingming.com // Added for: live.fanmingming.com:443
 DOMAIN-SUFFIX,hostloc.com // Added for: hostloc.com:443
 DOMAIN-SUFFIX,hostloc.net // Added for: www.hostloc.net:443
+DOMAIN-SUFFIX,kick.com // Added for: kick.com:443
+DOMAIN-SUFFIX,newrelic.com // Added for: mobile-collector.newrelic.com:443
+DOMAIN-SUFFIX,idcflare.com // Added for: idcflare.com:443

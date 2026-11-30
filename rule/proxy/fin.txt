@@ -1,4 +1,4 @@
-# Main total line 7318 
+# Main total line 7319 
 # ------------------------------------------
 AND,((OR,((IP-ASN,31898,no-resolve), (IP-ASN,20473,no-resolve), (IP-ASN,14061,no-resolve))), (OR,((DEST-PORT,3478), (DEST-PORT,7881))))
 DOMAIN,api.groq.com
@@ -4813,6 +4813,7 @@ DOMAIN-SUFFIX,producthunt.com
 DOMAIN-SUFFIX,project-syndicate.org
 DOMAIN-SUFFIX,prometheus.io
 DOMAIN-SUFFIX,prompthero.com
+DOMAIN-SUFFIX,propertyguru.com
 DOMAIN-SUFFIX,proporn.com
 DOMAIN-SUFFIX,prosciana.com
 DOMAIN-SUFFIX,prosettings.net

@@ -44,7 +44,6 @@ DOMAIN-SUFFIX,isafepal.com // Added for: wp.isafepal.com:443
 DOMAIN-SUFFIX,onesignal.com // Added for: api.onesignal.com:443
 DOMAIN-SUFFIX,byteplusvod.com // Added for: videocloud-i18n.byteplusvod.com:443
 DOMAIN-SUFFIX,jevusers.com // Added for: jevusers.com:443
-DOMAIN,69shuba.cx
 DOMAIN-SUFFIX,muse.ai // Added for: muse.ai:443
 DOMAIN-SUFFIX,metaaivm.com // Added for: hatch.metaaivm.com:443
 DOMAIN-SUFFIX,byabcde.com // Added for: api3.byabcde.com:443
@@ -70,3 +69,4 @@ DOMAIN-SUFFIX,hostloc.net // Added for: www.hostloc.net:443
 DOMAIN-SUFFIX,kick.com // Added for: kick.com:443
 DOMAIN-SUFFIX,newrelic.com // Added for: mobile-collector.newrelic.com:443
 DOMAIN-SUFFIX,idcflare.com // Added for: idcflare.com:443
+DOMAIN,69shuba.cx

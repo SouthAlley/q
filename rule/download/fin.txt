@@ -1,4 +1,4 @@
-# Main total line 1969 
+# Main total line 1971 
 # ------------------------------------------
 DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
 DOMAIN,addins.deepl.com
@@ -321,6 +321,7 @@ DOMAIN,download.beeper.com
 DOMAIN,download.clashverge.dev
 DOMAIN,download.cnet.com
 DOMAIN,download.cpuid.com
+DOMAIN,download.cue.im
 DOMAIN,download.cypress.io
 DOMAIN,download.delta.chat
 DOMAIN,download.dlsite.com
@@ -1247,6 +1248,7 @@ DOMAIN,release-assets.githubusercontent.com
 DOMAIN,release.arcboxcdn.com
 DOMAIN,release.runcloud.io
 DOMAIN,releases.arc.net
+DOMAIN,releases.astral.sh
 DOMAIN,releases.claude.com
 DOMAIN,releases.grapheneos.org
 DOMAIN,releases.landrop.app

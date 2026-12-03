@@ -1,7 +1,8 @@
-# Main total line 1065 
+# Main total line 1067 
 # ------------------------------------------
 DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
 DOMAIN,app.viayoo.com
+DOMAIN,challenges.cloudflare-cn.com
 DOMAIN,cn.download.nvidia.com
 DOMAIN,config.ubnt.com
 DOMAIN,dl.ubnt.com
@@ -782,6 +783,7 @@ DOMAIN-SUFFIX,segmentfault.com
 DOMAIN-SUFFIX,servicewechat.com
 DOMAIN-SUFFIX,sevencdn.com
 DOMAIN-SUFFIX,sf-express.com
+DOMAIN-SUFFIX,shangri-la.com
 DOMAIN-SUFFIX,shifen.com
 DOMAIN-SUFFIX,shumilou.net
 DOMAIN-SUFFIX,shyhhema.com

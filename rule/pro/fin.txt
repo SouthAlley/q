@@ -1,4 +1,4 @@
-# Main total line 639 
+# Main total line 651 
 # ------------------------------------------
 DOMAIN,69shuba.cx
 DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
@@ -333,6 +333,13 @@ DOMAIN-SUFFIX,nintendo.nl
 DOMAIN-SUFFIX,nintendowifi.net
 DOMAIN-SUFFIX,nodeimage.com
 DOMAIN-SUFFIX,nodeseek.com
+DOMAIN-SUFFIX,notion-static.com
+DOMAIN-SUFFIX,notion-status.com
+DOMAIN-SUFFIX,notion.com
+DOMAIN-SUFFIX,notion.new
+DOMAIN-SUFFIX,notion.site
+DOMAIN-SUFFIX,notion.so
+DOMAIN-SUFFIX,notionusercontent.com
 DOMAIN-SUFFIX,nsloon.com
 DOMAIN-SUFFIX,nssurge.com
 DOMAIN-SUFFIX,okx.com
@@ -495,6 +502,10 @@ DOMAIN-SUFFIX,ubi.com
 DOMAIN-SUFFIX,ubi.li
 DOMAIN-SUFFIX,ubisoft.com
 DOMAIN-SUFFIX,uk
+DOMAIN-SUFFIX,unity.com
+DOMAIN-SUFFIX,unity3d.com
+DOMAIN-SUFFIX,unity3dusercontent.com
+DOMAIN-SUFFIX,unityedu.com
 DOMAIN-SUFFIX,unrealengine.com
 DOMAIN-SUFFIX,uplay.com
 DOMAIN-SUFFIX,uptodown.com
@@ -514,6 +525,7 @@ DOMAIN-SUFFIX,vercel.sh
 DOMAIN-SUFFIX,vercel.store
 DOMAIN-SUFFIX,videos-rockstargames-com.akamaized.net
 DOMAIN-SUFFIX,vine.co
+DOMAIN-SUFFIX,vivox.com
 DOMAIN-SUFFIX,wa.me
 DOMAIN-SUFFIX,walletconnect.com
 DOMAIN-SUFFIX,whatbrowser.org

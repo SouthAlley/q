@@ -15,12 +15,12 @@ set wgetFix=-nv --no-config -t 3 --no-netrc -T 30 --connect-timeout=10 --read-ti
 set curlFix=-L -q --connect-timeout 10 -k -4 -m 30 -e "https://google.com/" -s -S -H "Accept-Language: en-us" -A "Mozilla/5.0 (iPhone; CPU iPhone OS 16_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/16.0 Mobile/15E148 Safari/604.1 SearchCraft/3.9.0 (Baidu; P2 16.0)"
 
 ::enable proxy in China local machine (not needed)
-set isproxy=0
-set httproxy=172.16.0.2:8899
+if not defined isproxy set isproxy=0
+if not defined httproxy set httproxy=172.16.0.2:8899
 
-if %isproxy%==1 set curlproxy= -x %httproxy%
-if %isproxy%==1 set http_proxy=%httproxy%
-if %isproxy%==1 set https_proxy=%httproxy%
+if "%isproxy%"=="1" set curlproxy= -x %httproxy%
+if "%isproxy%"=="1" set http_proxy=%httproxy%
+if "%isproxy%"=="1" set https_proxy=%httproxy%
 
 ::get binaries
 curl %curlFix%%curlproxy% --url https://raw.githubusercontent.com/DoingDog/DoingDog/main/busybox.exe -o busybox.exe

@@ -1,4 +1,4 @@
-# Main total line 24549 
+# Main total line 24548 
 # ------------------------------------------
 DOMAIN,1password.drift.click
 DOMAIN,a4e8s8k3.map2.ssl.hwcdn.net
@@ -32,7 +32,6 @@ DOMAIN,gog.salesmanago.com
 DOMAIN,hb4bbbbb.pmhcjk.com
 DOMAIN,holoxx.f5.si
 DOMAIN,hpstore.corpmerchandise.com
-DOMAIN,http-inputs-notion.splunkcloud.com
 DOMAIN,http-intake.logs.us5.datadoghq.com
 DOMAIN,hub.slarker.me
 DOMAIN,i.jeded.com

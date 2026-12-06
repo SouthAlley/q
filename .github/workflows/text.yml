@@ -19,6 +19,9 @@ jobs:
       - name: run main
         continue-on-error: false
         timeout-minutes: 20
+        env:
+          isproxy: "1"
+          httproxy: ${{ secrets.VPS_PROXY }}
         run: |
           .\r.cmd rule/pro
           

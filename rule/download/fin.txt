@@ -1,4 +1,4 @@
-# Main total line 1971 
+# Main total line 1972 
 # ------------------------------------------
 DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
 DOMAIN,addins.deepl.com
@@ -407,6 +407,7 @@ DOMAIN,fdroid.tetaneutral.net
 DOMAIN,fedora.nic.cz
 DOMAIN,fedorapeople.org
 DOMAIN,file.chobit.cc
+DOMAIN,files.vmpal.com
 DOMAIN,files2.freedownloadmanager.org
 DOMAIN,filters.cdn.skk.moe
 DOMAIN,formulae.brew.sh

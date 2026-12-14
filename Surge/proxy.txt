@@ -70,3 +70,5 @@ DOMAIN-SUFFIX,kick.com // Added for: kick.com:443
 DOMAIN-SUFFIX,newrelic.com // Added for: mobile-collector.newrelic.com:443
 DOMAIN-SUFFIX,idcflare.com // Added for: idcflare.com:443
 DOMAIN,69shuba.cx
+DOMAIN-SUFFIX,ghostclouds.win // Added for: ghostclouds.win:443
+DOMAIN-SUFFIX,buymeacoffee.com // Added for: cdnjs.buymeacoffee.com:443

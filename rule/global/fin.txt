@@ -1,4 +1,4 @@
-# Main total line 24555 
+# Main total line 24556 
 # ------------------------------------------
 DOMAIN,1password.drift.click
 DOMAIN,a4e8s8k3.map2.ssl.hwcdn.net
@@ -907,6 +907,7 @@ DOMAIN-SUFFIX,admob.com
 DOMAIN-SUFFIX,adorevids.com
 DOMAIN-SUFFIX,adporn.cc
 DOMAIN-SUFFIX,adpornu.xyz
+DOMAIN-SUFFIX,ads-pixiv.net
 DOMAIN-SUFFIX,adsense.com
 DOMAIN-SUFFIX,adskcloud.com
 DOMAIN-SUFFIX,adskcloud.net

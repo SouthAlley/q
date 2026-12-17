@@ -1,6 +1,5 @@
-# Main total line 1067 
+# Main total line 1066 
 # ------------------------------------------
-DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
 DOMAIN,app.viayoo.com
 DOMAIN,challenges.cloudflare-cn.com
 DOMAIN,cn.download.nvidia.com

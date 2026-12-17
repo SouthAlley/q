@@ -1,6 +1,5 @@
-# Main total line 1972 
+# Main total line 1971 
 # ------------------------------------------
-DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
 DOMAIN,addins.deepl.com
 DOMAIN,alpha-gnu-org.ip-connect.vn.ua
 DOMAIN,alpha.gnu.org

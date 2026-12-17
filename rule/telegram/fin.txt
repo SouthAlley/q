@@ -1,6 +1,5 @@
-# Main total line 28 
+# Main total line 27 
 # ------------------------------------------
-DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
 DOMAIN-SUFFIX,cdn-telegram.org
 DOMAIN-SUFFIX,graph.org
 DOMAIN-SUFFIX,legra.ph

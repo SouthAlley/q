@@ -1,16 +1,15 @@
 #########################################
 # Sukka's Ruleset - General Global Services
-# Last Updated: 2026-12-02T05:29:18.338Z
-# Size: 1279
+# Last Updated: 2026-12-17T15:29:00.347Z
+# Size: 1278
 # License: AGPL 3.0
 # Homepage: https:
 # GitHub: https:
 #
 # This file contains rules for services that are NOT available inside the Mainland China.
 #
-# $content-hash-v1$:Gq5jCYegEGMGiTthjhp46EDHW52wcVagt1epDOImJf0$
+# $content-hash-v1$:UQYRG7qnQk5sEx-uJJzUyfshfjTNfG55HBwmPjE96e4$
 #########################################
-DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
 DOMAIN-SUFFIX,ac
 DOMAIN-SUFFIX,ai
 DOMAIN-SUFFIX,at

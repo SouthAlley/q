@@ -1,5 +1,11 @@
 DOMAIN-KEYWORD,ruleset.skk.moe
 
+
+DOMAIN,dm.wo.com.cn
+DOMAIN,zzhc.vnet.cn
+DOMAIN,typdm.tydevice.com
+DOMAIN-SUFFIX,fxltsbl.com
+
 DOMAIN,app-alpha.bytedance.net
 ############
 # Google AdMob / Ad Manager (main banner network used by Badoo)

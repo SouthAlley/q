@@ -74,3 +74,4 @@ DOMAIN-SUFFIX,ghostclouds.win // Added for: ghostclouds.win:443
 DOMAIN-SUFFIX,buymeacoffee.com // Added for: cdnjs.buymeacoffee.com:443
 DOMAIN-SUFFIX,xdaforums.com // Added for: xdaforums.com:443
 DOMAIN-SUFFIX,archive.ph // Added for: archive.ph:443
+DOMAIN,son.zhiaon.top // Added for: son.zhiaon.top:443

@@ -75,3 +75,5 @@ DOMAIN-SUFFIX,buymeacoffee.com // Added for: cdnjs.buymeacoffee.com:443
 DOMAIN-SUFFIX,xdaforums.com // Added for: xdaforums.com:443
 DOMAIN-SUFFIX,archive.ph // Added for: archive.ph:443
 DOMAIN,son.zhiaon.top // Added for: son.zhiaon.top:443
+DOMAIN,live.fanmingming.cn // Added for: live.fanmingming.cn:443
+DOMAIN,api.rc-backup.com // Added for: api.rc-backup.com:443

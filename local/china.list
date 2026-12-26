@@ -250,6 +250,8 @@ DOMAIN-SUFFIX,cmfu.com
 DOMAIN-SUFFIX,cmpassport.com
 DOMAIN-SUFFIX,cn163.net
 DOMAIN-SUFFIX,cnb.cool
+DOMAIN-SUFFIX,cnbeta.com
+DOMAIN-SUFFIX,cnbetacdn.com
 DOMAIN-SUFFIX,cnblogs.com
 DOMAIN-SUFFIX,cnki.net
 DOMAIN-SUFFIX,cnlang.org
@@ -260,6 +262,7 @@ DOMAIN-SUFFIX,coloros.com
 DOMAIN-SUFFIX,coolapk.com
 DOMAIN-SUFFIX,coolapkmarket.com
 DOMAIN-SUFFIX,coolapkmarket.net
+DOMAIN-SUFFIX,cootekservice.com
 DOMAIN-SUFFIX,cowcs.com
 DOMAIN-SUFFIX,cowtransfer.com
 DOMAIN-SUFFIX,cqcbank.com
@@ -286,6 +289,7 @@ DOMAIN-SUFFIX,dct-cloud.com
 DOMAIN-SUFFIX,dewu.com
 DOMAIN-SUFFIX,dewucdn.com
 DOMAIN-SUFFIX,dfcfw.com
+DOMAIN-SUFFIX,dgtle.com
 DOMAIN-SUFFIX,dhrest.com
 DOMAIN-SUFFIX,dianping.com
 DOMAIN-SUFFIX,dida365.com
@@ -299,7 +303,6 @@ DOMAIN-SUFFIX,dingtalk.com
 DOMAIN-SUFFIX,dittocdn.com
 DOMAIN-SUFFIX,dizzylab.net
 DOMAIN-SUFFIX,dl.bscstorage.net
-DOMAIN-SUFFIX,dl.delivery.mp.microsoft.com
 DOMAIN-SUFFIX,dl.eccdnx.com
 DOMAIN-SUFFIX,dl.pinyuncloud.com
 DOMAIN-SUFFIX,dler.cloud
@@ -377,6 +380,7 @@ DOMAIN-SUFFIX,fun.tv
 DOMAIN-SUFFIX,funshion.com
 DOMAIN-SUFFIX,futu5.com
 DOMAIN-SUFFIX,futunn.com
+DOMAIN-SUFFIX,g-cores.com
 DOMAIN-SUFFIX,gameloft.com
 DOMAIN-SUFFIX,gamersky.com
 DOMAIN-SUFFIX,ganji.com
@@ -566,6 +570,7 @@ DOMAIN-SUFFIX,letvlive.com
 DOMAIN-SUFFIX,letvstore.com
 DOMAIN-SUFFIX,lf127.net
 DOMAIN-SUFFIX,lianjia.com
+DOMAIN-SUFFIX,licdn.com
 DOMAIN-SUFFIX,livechina.com
 DOMAIN-SUFFIX,lizhi.fm
 DOMAIN-SUFFIX,lizhi.io
@@ -606,6 +611,8 @@ DOMAIN-SUFFIX,mi-idc.com
 DOMAIN-SUFFIX,mi-img.com
 DOMAIN-SUFFIX,mi.com
 DOMAIN-SUFFIX,miaopai.com
+DOMAIN-SUFFIX,microsoft.com
+DOMAIN-SUFFIX,microsoftonline.com
 DOMAIN-SUFFIX,micstatic.com
 DOMAIN-SUFFIX,migucloud.com
 DOMAIN-SUFFIX,miguvideo.com
@@ -654,6 +661,8 @@ DOMAIN-SUFFIX,nruan.com
 DOMAIN-SUFFIX,nubia.com
 DOMAIN-SUFFIX,nuomi.com
 DOMAIN-SUFFIX,oceanengine.com
+DOMAIN-SUFFIX,office.com
+DOMAIN-SUFFIX,office365.com
 DOMAIN-SUFFIX,okr.com
 DOMAIN-SUFFIX,onedns.net
 DOMAIN-SUFFIX,oneplus.com
@@ -803,6 +812,7 @@ DOMAIN-SUFFIX,soku.com
 DOMAIN-SUFFIX,solidot.org
 DOMAIN-SUFFIX,soso.com
 DOMAIN-SUFFIX,soufunimg.com
+DOMAIN-SUFFIX,speedtest.net
 DOMAIN-SUFFIX,sspai.com
 DOMAIN-SUFFIX,startssl.com
 DOMAIN-SUFFIX,static163.net
@@ -864,6 +874,7 @@ DOMAIN-SUFFIX,udache.com
 DOMAIN-SUFFIX,udqqimg.com
 DOMAIN-SUFFIX,umeng.com
 DOMAIN-SUFFIX,umengcloud.com
+DOMAIN-SUFFIX,umetrip.com
 DOMAIN-SUFFIX,unionpay.com
 DOMAIN-SUFFIX,upaiyun.com
 DOMAIN-SUFFIX,upyun.com
@@ -1018,6 +1029,7 @@ DOMAIN-SUFFIX,zmz002.com
 DOMAIN-SUFFIX,zmzapi.com
 DOMAIN-SUFFIX,zmzapi.net
 DOMAIN-SUFFIX,zmzfile.com
+DOMAIN-SUFFIX,zoho.com
 DOMAIN-SUFFIX,zol.com
 DOMAIN-SUFFIX,zui.com
 DOMAIN-SUFFIX,zuimeitianqi.com

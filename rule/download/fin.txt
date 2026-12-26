@@ -1,4 +1,4 @@
-# Main total line 1971 
+# Main total line 1970 
 # ------------------------------------------
 DOMAIN,addins.deepl.com
 DOMAIN,alpha-gnu-org.ip-connect.vn.ua
@@ -1071,7 +1071,6 @@ DOMAIN,mirrors-ubuntu.behostings.com
 DOMAIN,mirrors.accretive-networks.net
 DOMAIN,mirrors.advancedhosters.com
 DOMAIN,mirrors.ae-online.de
-DOMAIN,mirrors.aliyun.com
 DOMAIN,mirrors.arpnetworks.com
 DOMAIN,mirrors.asnet.am
 DOMAIN,mirrors.atlas.net.co

@@ -1,4 +1,4 @@
-# Main total line 7362 
+# Main total line 7376 
 # ------------------------------------------
 AND,((OR,((IP-ASN,31898,no-resolve), (IP-ASN,20473,no-resolve), (IP-ASN,14061,no-resolve))), (OR,((DEST-PORT,3478), (DEST-PORT,7881))))
 DOMAIN,api.groq.com
@@ -377,6 +377,7 @@ DOMAIN-SUFFIX,annas-archive.gd
 DOMAIN-SUFFIX,annas-archive.gl
 DOMAIN-SUFFIX,annas-archive.org
 DOMAIN-SUFFIX,annatam.com
+DOMAIN-SUFFIX,anntw.com
 DOMAIN-SUFFIX,anobii.com
 DOMAIN-SUFFIX,anonfiles.com
 DOMAIN-SUFFIX,anontext.com
@@ -489,6 +490,7 @@ DOMAIN-SUFFIX,asianwomensfilm.de
 DOMAIN-SUFFIX,asiaone.com
 DOMAIN-SUFFIX,asiasociety.org
 DOMAIN-SUFFIX,asiatgp.com
+DOMAIN-SUFFIX,asiatimes.com
 DOMAIN-SUFFIX,ask.com
 DOMAIN-SUFFIX,askstudent.com
 DOMAIN-SUFFIX,askubuntu.com
@@ -1083,6 +1085,7 @@ DOMAIN-SUFFIX,chenpokongvip.com
 DOMAIN-SUFFIX,cherrysave.com
 DOMAIN-SUFFIX,chess.com
 DOMAIN-SUFFIX,chhongbi.org
+DOMAIN-SUFFIX,chiangraitimes.com
 DOMAIN-SUFFIX,chicagoncmtv.com
 DOMAIN-SUFFIX,chii.in
 DOMAIN-SUFFIX,chimeforchange.org
@@ -2619,6 +2622,7 @@ DOMAIN-SUFFIX,guccitimeless.com
 DOMAIN-SUFFIX,guishan.org
 DOMAIN-SUFFIX,gumroad.com
 DOMAIN-SUFFIX,gun-world.net
+DOMAIN-SUFFIX,gunosy.com
 DOMAIN-SUFFIX,gunsamerica.com
 DOMAIN-SUFFIX,gunsandammo.com
 DOMAIN-SUFFIX,guo.media
@@ -2958,6 +2962,7 @@ DOMAIN-SUFFIX,hypothes.is
 DOMAIN-SUFFIX,hysteria.network
 DOMAIN-SUFFIX,hyvor.com
 DOMAIN-SUFFIX,i-cable.com
+DOMAIN-SUFFIX,i-meihua.com
 DOMAIN-SUFFIX,i-scmp.com
 DOMAIN-SUFFIX,i2p2.de
 DOMAIN-SUFFIX,i2runner.com
@@ -3249,6 +3254,7 @@ DOMAIN-SUFFIX,iyouport.org
 DOMAIN-SUFFIX,izihost.org
 DOMAIN-SUFFIX,izles.net
 DOMAIN-SUFFIX,izlesem.org
+DOMAIN-SUFFIX,j-cast.com
 DOMAIN-SUFFIX,j.mp
 DOMAIN-SUFFIX,jable.tv
 DOMAIN-SUFFIX,jackjia.com
@@ -4217,6 +4223,7 @@ DOMAIN-SUFFIX,newipnow.com
 DOMAIN-SUFFIX,newmitbbs.com
 DOMAIN-SUFFIX,newrelic.com
 DOMAIN-SUFFIX,newrepublic.com
+DOMAIN-SUFFIX,news.livedoor.com
 DOMAIN-SUFFIX,news.nationalgeographic.com
 DOMAIN-SUFFIX,news18.com
 DOMAIN-SUFFIX,news24.com
@@ -4228,6 +4235,7 @@ DOMAIN-SUFFIX,newsdh.com
 DOMAIN-SUFFIX,newshub.co.nz
 DOMAIN-SUFFIX,newsmax.com
 DOMAIN-SUFFIX,newspeak.cc
+DOMAIN-SUFFIX,newspicks.com
 DOMAIN-SUFFIX,newstamago.com
 DOMAIN-SUFFIX,newstapa.org
 DOMAIN-SUFFIX,newstarnet.com
@@ -4256,6 +4264,7 @@ DOMAIN-SUFFIX,nhentai.com
 DOMAIN-SUFFIX,nhentai.net
 DOMAIN-SUFFIX,nianticlabs.com
 DOMAIN-SUFFIX,nicehash.com
+DOMAIN-SUFFIX,nifty.com
 DOMAIN-SUFFIX,nighost.org
 DOMAIN-SUFFIX,nightlife141.com
 DOMAIN-SUFFIX,nightswatch.top
@@ -5432,6 +5441,7 @@ DOMAIN-SUFFIX,slideshare.com
 DOMAIN-SUFFIX,slideshare.net
 DOMAIN-SUFFIX,slidesharecdn.com
 DOMAIN-SUFFIX,slinkset.com
+DOMAIN-SUFFIX,slownews.com
 DOMAIN-SUFFIX,slutload.com
 DOMAIN-SUFFIX,slutmoonbeam.com
 DOMAIN-SUFFIX,slyip.com
@@ -5442,6 +5452,7 @@ DOMAIN-SUFFIX,smart-edge.com
 DOMAIN-SUFFIX,smartdnsproxy.com
 DOMAIN-SUFFIX,smarthide.com
 DOMAIN-SUFFIX,smartmailcloud.com
+DOMAIN-SUFFIX,smartnews.com
 DOMAIN-SUFFIX,smartone.com
 DOMAIN-SUFFIX,smartoneholdings.com
 DOMAIN-SUFFIX,smartonerobotics.com
@@ -5847,7 +5858,10 @@ DOMAIN-SUFFIX,tg-me.com
 DOMAIN-SUFFIX,tgfcer.com
 DOMAIN-SUFFIX,tgstat.com
 DOMAIN-SUFFIX,thaicn.com
+DOMAIN-SUFFIX,thaiexaminer.com
 DOMAIN-SUFFIX,thaiheadlines.com
+DOMAIN-SUFFIX,thaipbsworld.com
+DOMAIN-SUFFIX,thaipublica.org
 DOMAIN-SUFFIX,thawte.com
 DOMAIN-SUFFIX,the-sun.com
 DOMAIN-SUFFIX,theatlantic.com

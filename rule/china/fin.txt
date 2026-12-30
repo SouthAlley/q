@@ -1,5 +1,6 @@
-# Main total line 1085 
+# Main total line 1089 
 # ------------------------------------------
+DOMAIN,api.deepseek.com
 DOMAIN,app.viayoo.com
 DOMAIN,autopatchcn.bhsr.com
 DOMAIN,autopatchcn.juequling.com
@@ -461,6 +462,7 @@ DOMAIN-SUFFIX,huawei.com
 DOMAIN-SUFFIX,huaweicloud.com
 DOMAIN-SUFFIX,huaweishop.net
 DOMAIN-SUFFIX,huaweistatic.com
+DOMAIN-SUFFIX,huazhu.com
 DOMAIN-SUFFIX,hujiang.com
 DOMAIN-SUFFIX,hunantv.com
 DOMAIN-SUFFIX,huoshan.com
@@ -472,10 +474,12 @@ DOMAIN-SUFFIX,huxiucdn.com
 DOMAIN-SUFFIX,huya.com
 DOMAIN-SUFFIX,hwccpc.com
 DOMAIN-SUFFIX,hwht.com
+DOMAIN-SUFFIX,hworld.com
 DOMAIN-SUFFIX,hwtrip.com
 DOMAIN-SUFFIX,hwwt8.com
 DOMAIN-SUFFIX,hxcdn.net
 DOMAIN-SUFFIX,hycdn.com
+DOMAIN-SUFFIX,hypergryph.com
 DOMAIN-SUFFIX,ibreader.com
 DOMAIN-SUFFIX,ibuscloud.com
 DOMAIN-SUFFIX,ibytedapm.com
